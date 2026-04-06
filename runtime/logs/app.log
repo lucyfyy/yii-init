@@ -1,0 +1,374 @@
+2026-04-06 08:46:22 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+    in /home/bam/demo/myapp/views/layouts/main.php:80
+    in /home/bam/demo/myapp/controllers/SiteController.php:64
+2026-04-06 08:46:22 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:46:22 [192.168.100.217][100][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'user-tz' => 'Asia/Jakarta'
+    'metabase_DEVICE' => 'fbefb71b-a1d2-4e14-b077-623840acee39'
+    'metabase_TIMEOUT' => 'alive'
+    'metabase_SESSION' => '0885303c-b527-4c22-b7db-e9375ef94c4e'
+    'PHPSESSID' => 'qlr3mfhm69k4h684qdj8ndrh5m'
+    '_csrf' => '0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI\";}'
+    '_identity' => '85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a:2:{i:0;s:9:\"_identity\";i:1;s:28:\"[\"100\",\"test100key\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => '100'
+    '__authKey' => 'test100key'
+]
+
+$_SERVER = [
+    'USER' => 'www-data'
+    'HOME' => '/var/www'
+    'ORACLE_HOME' => '/opt/oracle/instantclient_21_20'
+    'SCRIPT_NAME' => '/myapp/web/index.php'
+    'REQUEST_URI' => '/myapp/web/index.php'
+    'QUERY_STRING' => ''
+    'REQUEST_METHOD' => 'GET'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'REMOTE_PORT' => '42308'
+    'SCRIPT_FILENAME' => '/var/www/html/myapp/web/index.php'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'CONTEXT_PREFIX' => ''
+    'REQUEST_SCHEME' => 'http'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REMOTE_ADDR' => '192.168.100.217'
+    'SERVER_PORT' => '80'
+    'SERVER_ADDR' => '192.168.100.106'
+    'SERVER_NAME' => '192.168.100.106'
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_SIGNATURE' => ''
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_COOKIE' => 'user-tz=Asia/Jakarta; metabase.DEVICE=fbefb71b-a1d2-4e14-b077-623840acee39; metabase.TIMEOUT=alive; metabase.SESSION=0885303c-b527-4c22-b7db-e9375ef94c4e; PHPSESSID=qlr3mfhm69k4h684qdj8ndrh5m; _csrf=0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI%22%3B%7D; _identity=85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A28%3A%22%5B%22100%22%2C%22test100key%22%2C2592000%5D%22%3B%7D'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://192.168.100.106/myapp/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0'
+    'HTTP_HOST' => '192.168.100.106'
+    'proxy-nokeepalive' => '1'
+    'FCGI_ROLE' => 'RESPONDER'
+    'PHP_SELF' => '/myapp/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1775465182.2117
+    'REQUEST_TIME' => 1775465182
+]
+2026-04-06 08:46:25 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+    in /home/bam/demo/myapp/views/layouts/main.php:80
+    in /home/bam/demo/myapp/controllers/SiteController.php:64
+2026-04-06 08:46:25 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:46:25 [192.168.100.217][100][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'user-tz' => 'Asia/Jakarta'
+    'metabase_DEVICE' => 'fbefb71b-a1d2-4e14-b077-623840acee39'
+    'metabase_TIMEOUT' => 'alive'
+    'metabase_SESSION' => '0885303c-b527-4c22-b7db-e9375ef94c4e'
+    'PHPSESSID' => 'qlr3mfhm69k4h684qdj8ndrh5m'
+    '_csrf' => '0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI\";}'
+    '_identity' => '85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a:2:{i:0;s:9:\"_identity\";i:1;s:28:\"[\"100\",\"test100key\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => '100'
+    '__authKey' => 'test100key'
+]
+
+$_SERVER = [
+    'USER' => 'www-data'
+    'HOME' => '/var/www'
+    'ORACLE_HOME' => '/opt/oracle/instantclient_21_20'
+    'SCRIPT_NAME' => '/myapp/web/index.php'
+    'REQUEST_URI' => '/myapp/web/index.php'
+    'QUERY_STRING' => ''
+    'REQUEST_METHOD' => 'GET'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'REMOTE_PORT' => '42308'
+    'SCRIPT_FILENAME' => '/var/www/html/myapp/web/index.php'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'CONTEXT_PREFIX' => ''
+    'REQUEST_SCHEME' => 'http'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REMOTE_ADDR' => '192.168.100.217'
+    'SERVER_PORT' => '80'
+    'SERVER_ADDR' => '192.168.100.106'
+    'SERVER_NAME' => '192.168.100.106'
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_SIGNATURE' => ''
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_COOKIE' => 'user-tz=Asia/Jakarta; metabase.DEVICE=fbefb71b-a1d2-4e14-b077-623840acee39; metabase.TIMEOUT=alive; metabase.SESSION=0885303c-b527-4c22-b7db-e9375ef94c4e; PHPSESSID=qlr3mfhm69k4h684qdj8ndrh5m; _csrf=0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI%22%3B%7D; _identity=85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A28%3A%22%5B%22100%22%2C%22test100key%22%2C2592000%5D%22%3B%7D'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://192.168.100.106/myapp/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0'
+    'HTTP_HOST' => '192.168.100.106'
+    'proxy-nokeepalive' => '1'
+    'FCGI_ROLE' => 'RESPONDER'
+    'PHP_SELF' => '/myapp/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1775465185.281
+    'REQUEST_TIME' => 1775465185
+]
+2026-04-06 08:49:28 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory does not exist:  in /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php:256
+Stack trace:
+#0 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(576): yii\web\AssetManager->checkBasePathPermission()
+#1 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(508): yii\web\AssetManager->publishDirectory()
+#2 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetBundle.php(211): yii\web\AssetManager->publish()
+#3 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(312): yii\web\AssetBundle->publish()
+#4 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(283): yii\web\AssetManager->loadBundle()
+#5 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/View.php(331): yii\web\AssetManager->getBundle()
+#6 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/View.php(336): yii\web\View->registerAssetBundle()
+#7 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetBundle.php(153): yii\web\View->registerAssetBundle()
+#8 /home/bam/demo/myapp/views/layouts/main.php(13): yii\web\AssetBundle::register()
+#9 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/View.php(347): require('...')
+#10 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#11 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(465): yii\base\View->renderFile()
+#12 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(451): yii\base\Controller->renderContent()
+#13 /home/bam/demo/myapp/controllers/SiteController.php(64): yii\base\Controller->render()
+#14 [internal function]: app\controllers\SiteController->actionIndex()
+#15 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/InlineAction.php(66): call_user_func_array()
+#16 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(197): yii\base\InlineAction->runWithParams()
+#17 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Module.php(554): yii\base\Controller->runAction()
+#18 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/Application.php(112): yii\base\Module->runAction()
+#19 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Application.php(391): yii\web\Application->handleRequest()
+#20 /home/bam/demo/myapp/web/index.php(12): yii\base\Application->run()
+#21 {main}
+2026-04-06 08:49:28 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:49:28 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:49:28 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'user-tz' => 'Asia/Jakarta'
+    'metabase_DEVICE' => 'fbefb71b-a1d2-4e14-b077-623840acee39'
+    'metabase_TIMEOUT' => 'alive'
+    'metabase_SESSION' => '0885303c-b527-4c22-b7db-e9375ef94c4e'
+    'PHPSESSID' => 'qlr3mfhm69k4h684qdj8ndrh5m'
+    '_csrf' => '0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI\";}'
+    '_identity' => '85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a:2:{i:0;s:9:\"_identity\";i:1;s:28:\"[\"100\",\"test100key\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => '100'
+    '__authKey' => 'test100key'
+]
+
+$_SERVER = [
+    'USER' => 'www-data'
+    'HOME' => '/var/www'
+    'ORACLE_HOME' => '/opt/oracle/instantclient_21_20'
+    'SCRIPT_NAME' => '/myapp/web/index.php'
+    'REQUEST_URI' => '/myapp/web/index.php'
+    'QUERY_STRING' => ''
+    'REQUEST_METHOD' => 'GET'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'REMOTE_PORT' => '40468'
+    'SCRIPT_FILENAME' => '/var/www/html/myapp/web/index.php'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'CONTEXT_PREFIX' => ''
+    'REQUEST_SCHEME' => 'http'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REMOTE_ADDR' => '192.168.100.217'
+    'SERVER_PORT' => '80'
+    'SERVER_ADDR' => '192.168.100.106'
+    'SERVER_NAME' => '192.168.100.106'
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_SIGNATURE' => ''
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_COOKIE' => 'user-tz=Asia/Jakarta; metabase.DEVICE=fbefb71b-a1d2-4e14-b077-623840acee39; metabase.TIMEOUT=alive; metabase.SESSION=0885303c-b527-4c22-b7db-e9375ef94c4e; PHPSESSID=qlr3mfhm69k4h684qdj8ndrh5m; _csrf=0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI%22%3B%7D; _identity=85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A28%3A%22%5B%22100%22%2C%22test100key%22%2C2592000%5D%22%3B%7D'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://192.168.100.106/myapp/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0'
+    'HTTP_HOST' => '192.168.100.106'
+    'proxy-nokeepalive' => '1'
+    'FCGI_ROLE' => 'RESPONDER'
+    'PHP_SELF' => '/myapp/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1775465368.5005
+    'REQUEST_TIME' => 1775465368
+]
+2026-04-06 08:49:40 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory is not writable by the Web process: /home/bam/demo/myapp/web/assets in /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php:260
+Stack trace:
+#0 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(576): yii\web\AssetManager->checkBasePathPermission()
+#1 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(508): yii\web\AssetManager->publishDirectory()
+#2 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetBundle.php(211): yii\web\AssetManager->publish()
+#3 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(312): yii\web\AssetBundle->publish()
+#4 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetManager.php(283): yii\web\AssetManager->loadBundle()
+#5 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/View.php(331): yii\web\AssetManager->getBundle()
+#6 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/View.php(336): yii\web\View->registerAssetBundle()
+#7 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/AssetBundle.php(153): yii\web\View->registerAssetBundle()
+#8 /home/bam/demo/myapp/views/layouts/main.php(13): yii\web\AssetBundle::register()
+#9 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/View.php(347): require('...')
+#10 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#11 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(465): yii\base\View->renderFile()
+#12 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(451): yii\base\Controller->renderContent()
+#13 /home/bam/demo/myapp/controllers/SiteController.php(64): yii\base\Controller->render()
+#14 [internal function]: app\controllers\SiteController->actionIndex()
+#15 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/InlineAction.php(66): call_user_func_array()
+#16 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Controller.php(197): yii\base\InlineAction->runWithParams()
+#17 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Module.php(554): yii\base\Controller->runAction()
+#18 /home/bam/demo/myapp/vendor/yiisoft/yii2/web/Application.php(112): yii\base\Module->runAction()
+#19 /home/bam/demo/myapp/vendor/yiisoft/yii2/base/Application.php(391): yii\web\Application->handleRequest()
+#20 /home/bam/demo/myapp/web/index.php(12): yii\base\Application->run()
+#21 {main}
+2026-04-06 08:49:40 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:49:40 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:49:40 [192.168.100.217][100][qlr3mfhm69k4h684qdj8ndrh5m][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'user-tz' => 'Asia/Jakarta'
+    'metabase_DEVICE' => 'fbefb71b-a1d2-4e14-b077-623840acee39'
+    'metabase_TIMEOUT' => 'alive'
+    'metabase_SESSION' => '0885303c-b527-4c22-b7db-e9375ef94c4e'
+    'PHPSESSID' => 'qlr3mfhm69k4h684qdj8ndrh5m'
+    '_csrf' => '0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI\";}'
+    '_identity' => '85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a:2:{i:0;s:9:\"_identity\";i:1;s:28:\"[\"100\",\"test100key\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => '100'
+    '__authKey' => 'test100key'
+]
+
+$_SERVER = [
+    'USER' => 'www-data'
+    'HOME' => '/var/www'
+    'ORACLE_HOME' => '/opt/oracle/instantclient_21_20'
+    'SCRIPT_NAME' => '/myapp/web/index.php'
+    'REQUEST_URI' => '/myapp/web/index.php'
+    'QUERY_STRING' => ''
+    'REQUEST_METHOD' => 'GET'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'REMOTE_PORT' => '60170'
+    'SCRIPT_FILENAME' => '/var/www/html/myapp/web/index.php'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'CONTEXT_PREFIX' => ''
+    'REQUEST_SCHEME' => 'http'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REMOTE_ADDR' => '192.168.100.217'
+    'SERVER_PORT' => '80'
+    'SERVER_ADDR' => '192.168.100.106'
+    'SERVER_NAME' => '192.168.100.106'
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_SIGNATURE' => ''
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_COOKIE' => 'user-tz=Asia/Jakarta; metabase.DEVICE=fbefb71b-a1d2-4e14-b077-623840acee39; metabase.TIMEOUT=alive; metabase.SESSION=0885303c-b527-4c22-b7db-e9375ef94c4e; PHPSESSID=qlr3mfhm69k4h684qdj8ndrh5m; _csrf=0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI%22%3B%7D; _identity=85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A28%3A%22%5B%22100%22%2C%22test100key%22%2C2592000%5D%22%3B%7D'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://192.168.100.106/myapp/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0'
+    'HTTP_HOST' => '192.168.100.106'
+    'proxy-nokeepalive' => '1'
+    'FCGI_ROLE' => 'RESPONDER'
+    'PHP_SELF' => '/myapp/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1775465380.5608
+    'REQUEST_TIME' => 1775465380
+]
+2026-04-06 08:49:51 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+    in /home/bam/demo/myapp/views/layouts/main.php:80
+    in /home/bam/demo/myapp/controllers/SiteController.php:64
+2026-04-06 08:49:51 [192.168.100.217][100][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 192.168.100.217
+2026-04-06 08:49:51 [192.168.100.217][100][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'user-tz' => 'Asia/Jakarta'
+    'metabase_DEVICE' => 'fbefb71b-a1d2-4e14-b077-623840acee39'
+    'metabase_TIMEOUT' => 'alive'
+    'metabase_SESSION' => '0885303c-b527-4c22-b7db-e9375ef94c4e'
+    'PHPSESSID' => 'qlr3mfhm69k4h684qdj8ndrh5m'
+    '_csrf' => '0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI\";}'
+    '_identity' => '85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a:2:{i:0;s:9:\"_identity\";i:1;s:28:\"[\"100\",\"test100key\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => '100'
+    '__authKey' => 'test100key'
+]
+
+$_SERVER = [
+    'USER' => 'www-data'
+    'HOME' => '/var/www'
+    'ORACLE_HOME' => '/opt/oracle/instantclient_21_20'
+    'SCRIPT_NAME' => '/myapp/web/index.php'
+    'REQUEST_URI' => '/myapp/web/index.php'
+    'QUERY_STRING' => ''
+    'REQUEST_METHOD' => 'GET'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'REMOTE_PORT' => '36030'
+    'SCRIPT_FILENAME' => '/var/www/html/myapp/web/index.php'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'CONTEXT_PREFIX' => ''
+    'REQUEST_SCHEME' => 'http'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REMOTE_ADDR' => '192.168.100.217'
+    'SERVER_PORT' => '80'
+    'SERVER_ADDR' => '192.168.100.106'
+    'SERVER_NAME' => '192.168.100.106'
+    'SERVER_SOFTWARE' => 'Apache'
+    'SERVER_SIGNATURE' => ''
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_COOKIE' => 'user-tz=Asia/Jakarta; metabase.DEVICE=fbefb71b-a1d2-4e14-b077-623840acee39; metabase.TIMEOUT=alive; metabase.SESSION=0885303c-b527-4c22-b7db-e9375ef94c4e; PHPSESSID=qlr3mfhm69k4h684qdj8ndrh5m; _csrf=0df50a50e837ae8533d857cc6c50b948ec6b06729cae930c6f3dc7587b6ed000a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22OQfGoul0KFXTheHjHc1QT7A6yzRhzzDI%22%3B%7D; _identity=85ffc68f46ecb4ba6a79e90d1bfdbcc57ec4d9fa7af0822909dd8152c15f79b2a%3A2%3A%7Bi%3A0%3Bs%3A9%3A%22_identity%22%3Bi%3A1%3Bs%3A28%3A%22%5B%22100%22%2C%22test100key%22%2C2592000%5D%22%3B%7D'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://192.168.100.106/myapp/web/index.php?r=site%2Flogin'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0'
+    'HTTP_HOST' => '192.168.100.106'
+    'proxy-nokeepalive' => '1'
+    'FCGI_ROLE' => 'RESPONDER'
+    'PHP_SELF' => '/myapp/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1775465391.1803
+    'REQUEST_TIME' => 1775465391
+]
